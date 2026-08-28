@@ -1,19 +1,19 @@
-1. J'ai commencé par installer express  
+1. Commencé par installer express  
 ```bash
 npm install express
 ```
 
-2. Après j'ai installé express generetor
+2. Après installé express generetor
 ```bash
 npm install -g express-generator
 ```
 
-3. Puis j'ai généré mon arborescence
+3. Puis généré votre arborescence
 ```bash
 express --no-view
 ```
 
-4. Et pour fini j'ai fais un npm install
+4. Et pour fini faite un npm install
 ```bash
 npm install
 ```
